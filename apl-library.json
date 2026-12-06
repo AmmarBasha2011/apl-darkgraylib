@@ -1,0 +1,20 @@
+{
+  "name": "darkgraylib",
+  "package": "darkgraylib",
+  "version": "1.0.0",
+  "title": "مكتبة darkgraylib — مكتبة darkgraylib للغة APL للغة APL",
+  "description": "مكتبة darkgraylib للغة APL. كلمات عربية للغة APL تلف حزمة darkgraylib.",
+  "entry": "darkgraylib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "darkgraylib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "darkgraylib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-darkgraylib"
+}
