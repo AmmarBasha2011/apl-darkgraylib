@@ -3,7 +3,7 @@
  "package": "darkgraylib",
  "version": "1.0.0",
  "title": "مكتبة darkgraylib للغة APL",
- "description": "مكتبة darkgraylib للغة APL. كلمات عربية للغة APL تلف حزمة darkgraylib.",
+ "description": "أدوات مشتركة لأدوات تنسيق الكود بأسماء عربية: الإعدادات وترميز قوائم TOML.",
  "entry": "darkgraylib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
